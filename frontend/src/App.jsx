@@ -68,7 +68,7 @@ export default function App() {
     setLoading(l => ({ ...l, pred: true }))
     setError(null)
     try {
-      const res = await fetch('/api/predictions')
+      const res = await fetch('https://momentum-backend-isf6.onrender.com/api/predictions'))
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
       const data = await res.json()
       setPredictions(data)
@@ -84,7 +84,7 @@ export default function App() {
     setLoading(l => ({ ...l, bt: true }))
     setError(null)
     try {
-      const res = await fetch('/api/backtest')
+      const res = await fetch('https://momentum-backend-isf6.onrender.com/api/backtest')
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
       const data = await res.json()
       setBacktest(data)

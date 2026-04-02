@@ -7,5 +7,8 @@ export default defineConfig({
     proxy: {
       '/api': 'http://localhost:8000'
     }
+  },
+  define: {
+    'import.meta.env.VITE_API_URL': JSON.stringify('https://momentum-backend-isf6.onrender.com')
   }
 })
